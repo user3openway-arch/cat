@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+}
+
+.bone {
+    width: 1000px;
+    height: 1000px;
+    margin: 200px auto;
+    background: rgb(150, 150, 150);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    border-radius: 10px;
+
+    > div:nth-child(1),div:nth-child(2),div:nth-child(3) {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-around;
+        gap: 150px;
+
+        > .circle {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            background: #000;
+            border: 1px solid red;
+            transition: all .3s ease;
+        }
+
+        > .circle:hover {
+            background-color: red;
+            border-color: black;
+        }
+    }
+}
